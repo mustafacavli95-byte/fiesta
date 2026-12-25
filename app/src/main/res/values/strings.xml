@@ -1,0 +1,156 @@
+<resources>
+    <string name="app_name">Fiesta OBD</string>
+    <string name="nav_drive">Sürüş</string>
+    <string name="nav_live">Canlı Veri</string>
+    <string name="nav_dtc">Arızalar</string>
+    <string name="nav_history">Yakıt</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="status_disconnected">Bağlı değil</string>
+    <string name="status_connected">Bağlı</string>
+    <string name="status_simulator_badge">DENEME</string>
+    <string name="status_connecting">Bağlanıyor…</string>
+    <string name="status_reconnecting">Yeniden bağlanıyor…</string>
+    <string name="status_stage1_badge">Sürüm 1.0 · Çevrimdışı</string>
+    <string name="vehicle_profile_title">2011 Ford Fiesta 1.4 TDCi</string>
+    <string name="vehicle_profile_subtitle">Euro 4 · Klasik Bluetooth (ELM327) · Çevrimdışı</string>
+
+    <string name="drive_empty_title">Sürüş ekranı hazır</string>
+    <string name="drive_empty_desc">Ayarlar sekmesinden Bluetooth adaptörüne veya deneme moduna bağlanabilir, arka plan fotoğrafı ve şeffaflığı ayarlayabilirsin.</string>
+    <string name="drive_edit_open">Panoyu düzenle</string>
+    <string name="drive_edit_done">Düzenlemeyi bitir</string>
+    <string name="drive_edit_locked_desc">Sürüş sırasında düzenleme kilitli</string>
+    <string name="drive_reset_page">Sayfayı varsayılana sıfırla</string>
+    <string name="drive_edit_hint">Düzenlemek için herhangi bir kutucuğa dokun. Dikey ve yatay düzenler ayrı saklanır.</string>
+    <string name="drive_editor_move">Konum</string>
+    <string name="drive_editor_style">Görünüm Türü</string>
+    <string name="drive_editor_color">Vurgu Rengi</string>
+    <string name="drive_editor_metric">Gösterilecek Veri</string>
+    <string name="drive_editor_save">Kaydet</string>
+
+    <string name="metric_speed">Hız</string>
+    <string name="metric_rpm">Devir</string>
+    <string name="metric_coolant">Soğutma Suyu Sıcaklığı</string>
+    <string name="metric_coolant_short">Soğutma Suyu</string>
+    <string name="metric_intake_temp">Emme Havası Sıcaklığı</string>
+    <string name="metric_voltage">Akü Gerilimi</string>
+    <string name="metric_fuel">Anlık Yakıt Tüketimi</string>
+    <string name="metric_boost">Turbo Doldurma Basıncı</string>
+    <string name="metric_map_pressure">Emme Manifoldu Basıncı</string>
+    <string name="metric_oil_temp">Motor Yağı Sıcaklığı</string>
+    <string name="metric_waiting">—</string>
+    <string name="metric_unsupported">Desteklenmiyor</string>
+    <string name="metric_unsupported_short">Yok</string>
+    <string name="unit_kmh">km/sa</string>
+    <string name="unit_rpm">dev/dk</string>
+    <string name="unit_c">°C</string>
+    <string name="unit_v">V</string>
+    <string name="unit_l100">L/100km</string>
+    <string name="unit_bar">bar</string>
+    <string name="unit_km">km</string>
+    <string name="fuel_empty_label">E</string>
+    <string name="fuel_full_label">F</string>
+    <string name="cd_fiesta_car">Mavi Ford Fiesta ön görünüm</string>
+    <string name="cd_fullscreen_toggle">Tam ekran kokpit görünümünü aç veya kapat</string>
+    <string name="go_to_appearance">Görünümü Ayarla</string>
+
+    <string name="live_title">Canlı Veri</string>
+    <string name="live_empty_title">Ölçüm kodu taraması bekleniyor</string>
+    <string name="live_empty_desc">Ayarlar sekmesinden adaptöre veya deneme moduna bağlandığında desteklenen algılayıcılar (0100/0120/0140/0160) otomatik taranır. Araçta olmayan veriler 0 değil Desteklenmiyor olarak görünür.</string>
+    <string name="live_planned_items">Planlanan temel veriler</string>
+
+    <string name="dtc_title">Arıza Kodları</string>
+    <string name="dtc_empty_title">Henüz tarama yapılmadı</string>
+    <string name="dtc_empty_desc">Kayıtlı (03), bekleyen (07) ve kalıcı (0A) arıza kodlarını okumak için önce bağlan, ardından “Arıza Kodlarını Tara” düğmesine dokun.</string>
+    <string name="dtc_safety_note">Güvenlik kuralı: Hareket halindeyken veya motor çalışırken kod silme (Mod 04) kilitli kalır. Silinen kodların geçmişi uygulamadan silinmez.</string>
+    <string name="dtc_scan_button">Arıza Kodlarını Tara</string>
+    <string name="dtc_scanning">Taranıyor…</string>
+    <string name="dtc_clear_button">Arıza Kodlarını Sil (Mod 04)</string>
+    <string name="dtc_clear_locked_disconnected">Kod silmek için önce adaptöre veya deneme moduna bağlan.</string>
+    <string name="dtc_clear_locked_running">Kilitli: Kod silmek için araç durmalı (0 km/sa) ve motor kapalı, kontak açık olmalı (0 dev/dk).</string>
+    <string name="dtc_clear_unlocked">Güvenlik koşulu sağlandı: Araç duruyor ve motor kapalı (0 km/sa · 0 dev/dk).</string>
+    <string name="dtc_sim_ignition_toggle">Deneme testi: Kontak açık, motor kapalı</string>
+    <string name="dtc_filter_real">Gerçek Araç</string>
+    <string name="dtc_filter_sim">Deneme Modu</string>
+    <string name="dtc_freeze_frame_title">Arıza Anı Kaydı (Mod 02)</string>
+    <string name="dtc_clear_step1_title">1/2 · Kod Silme Uyarısı</string>
+    <string name="dtc_clear_step1_body">Mod 04 komutu araca gönderildiğinde motor arıza lambası, kayıtlı ve bekleyen kodlar, arıza anı verileri ve emisyon hazırlık testleri sıfırlanır.\n\nUygulama içindeki geçmiş arıza kayıtları ve arıza anı özetleri silinmez; yalnızca “silinmiş” olarak işaretlenir.</string>
+    <string name="dtc_clear_step2_title">2/2 · Son Güvenlik Onayı</string>
+    <string name="dtc_clear_step2_body">Araç tamamen duruyor mu, el freni çekili mi ve motor kapalı (yalnızca kontak açık) durumda mı?\n\nOnaylarsan arıza silme (Mod 04) komutu gönderilecek.</string>
+    <string name="dtc_clear_continue">Anladım, Devam Et</string>
+    <string name="dtc_clear_confirm">Evet, Kodları Sil</string>
+    <string name="dtc_clear_cancel">Vazgeç</string>
+
+    <string name="notif_channel_recording">Arka Plan OBD2 Kaydı</string>
+    <string name="notif_channel_recording_desc">Sürüş sırasında ekran kapalıyken OBD2 verilerini kaydetmeye devam etmek için kalıcı bildirim.</string>
+    <string name="notif_channel_alerts">Arıza Kodu Uyarıları</string>
+    <string name="notif_channel_alerts_desc">Yeni veya tekrar eden arıza kodu tespit edildiğinde uyarı verir.</string>
+    <string name="service_recording_default">Bağlantı aktif · kayıt sürüyor</string>
+
+    <string name="history_title">Yakıt ve Geçmiş</string>
+    <string name="history_empty_title">Kayıt bulunmuyor</string>
+    <string name="history_empty_desc">Yukarıdan yeni bir yolculuk sayacı oluşturduğunda sürüş verilerin otomatik kaydedilir ve dışa aktarılabilir.</string>
+    <string name="history_tank_default">Varsayılan depo: 45 L (ayarlardan değiştirilebilir)</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_alerts">Uyarı Eşikleri ve Sesli Uyarı</string>
+    <string name="alert_coolant_threshold">Yüksek hararet eşiği</string>
+    <string name="alert_voltage_threshold">Düşük akü gerilimi eşiği</string>
+    <string name="alert_rpm_threshold">Yüksek devir uyarısı</string>
+    <string name="alert_visual_toggle">Görsel uyarı bandı göster</string>
+    <string name="alert_sound_toggle">Sesli uyarı tonu çal</string>
+
+    <string name="settings_section_appearance">Görünüm ve Arka Plan</string>
+    <string name="settings_card_opacity">Kart şeffaflığı</string>
+    <string name="settings_bar_opacity">Üst / alt bar şeffaflığı</string>
+    <string name="settings_bg_dim">Arka plan karartma</string>
+    <string name="settings_night_mode">Gece modu (ek karartma)</string>
+    <string name="settings_keep_screen_on">Ekranı açık tut</string>
+    <string name="settings_pick_photo">Arka Plan Fotoğrafı Seç</string>
+    <string name="settings_change_photo">Fotoğrafı Değiştir</string>
+    <string name="settings_clear_photo">Fotoğrafı Kaldır</string>
+    <string name="settings_photo_active">Özel fotoğraf aktif (telefon içinde saklanıyor)</string>
+    <string name="settings_photo_none">Düz koyu zemin kullanılıyor</string>
+    <string name="settings_photo_error">Fotoğraf kaydedilemedi. Başka bir görsel deneyin.</string>
+    <string name="settings_reset_appearance">Görünüm Ayarlarını Sıfırla</string>
+
+    <string name="settings_section_permissions">Telefon İzinleri</string>
+    <string name="settings_perm_bluetooth">Bluetooth bağlantısı</string>
+    <string name="settings_perm_notifications">Bildirimler</string>
+    <string name="settings_perm_granted">Verildi</string>
+    <string name="settings_perm_denied">Verilmedi</string>
+    <string name="settings_perm_request">İzinleri İste</string>
+    <string name="settings_perm_note">Bluetooth izni ELM327 bağlantısı ve arka plan kaydı için, bildirim izni ekran kapalıyken kayıt bildirimi ve yeni arıza kodu uyarısı için kullanılır. İnternet ve depolama izni istenmez.</string>
+    <string name="settings_miui_battery_tip">Xiaomi Redmi Note 10S ipucu: Ekran kapalıyken kaydın kesilmemesi için Ayarlar › Uygulamalar › Fiesta OBD › Pil tasarrufu bölümünden “Kısıtlama yok” seçeneğini aç.</string>
+
+    <string name="settings_section_connection">OBD2 Bağlantı ve Deneme Modu</string>
+    <string name="conn_auto_connect">Açılışta son adaptöre otomatik bağlan</string>
+    <string name="conn_start_simulator">Deneme Modunu Başlat</string>
+    <string name="conn_stop_simulator">Deneme Modunu Durdur</string>
+    <string name="conn_disconnect">Bağlantıyı Kes</string>
+    <string name="conn_paired_devices">Eşleşmiş Bluetooth Cihazları</string>
+    <string name="conn_refresh_devices">Yenile</string>
+    <string name="conn_bt_permission_needed">Eşleşmiş cihazları görmek için önce aşağıdan Bluetooth iznini ver.</string>
+    <string name="conn_bt_disabled">Bluetooth kapalı. Adaptöre bağlanmak için telefonun Bluetooth ayarını aç.</string>
+    <string name="conn_no_devices">Eşleşmiş Bluetooth cihazı bulunamadı. ELM327 adaptörünü önce telefon ayarlarından eşleştir.</string>
+    <string name="conn_protocol_label">İletişim Protokolü</string>
+    <string name="conn_adapter_label">Adaptör</string>
+    <string name="conn_latency_label">Yanıt süresi</string>
+    <string name="conn_last_error_label">Son uyarı</string>
+    <string name="conn_selected_badge">Seçili</string>
+    <string name="conn_simulator_note">Deneme modu gerçek araç verilerine karışmaz; araca inmeden devir, hız ve arıza taramasını sınamak içindir.</string>
+    <string name="conn_connect_btn">Bağlan</string>
+
+    <string name="settings_section_about">Uygulama Bilgisi</string>
+    <string name="settings_about_privacy">İnternet, hesap, reklam ve bulut yok. Tüm veriler yalnızca telefonda saklanır.</string>
+    <string name="settings_about_stage">Sürüm: 1.0.0 (Yayın Sürümü)</string>
+    <string name="settings_about_vehicle">Araç: 2011 Ford Fiesta 1.4 TDCi (Euro 4)</string>
+
+    <string name="cd_tab_drive">Sürüş sekmesi</string>
+    <string name="cd_tab_live">Canlı veri sekmesi</string>
+    <string name="cd_tab_dtc">Arızalar sekmesi</string>
+    <string name="cd_tab_history">Yakıt ve geçmiş sekmesi</string>
+    <string name="cd_tab_settings">Ayarlar sekmesi</string>
+    <string name="cd_custom_background">Özel arka plan fotoğrafı</string>
+    <string name="cd_appearance_icon">Görünüm ayarları</string>
+</resources>

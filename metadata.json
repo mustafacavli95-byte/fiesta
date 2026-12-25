@@ -1,0 +1,6 @@
+{
+  "name": "Fiesta OBD",
+  "description": "2011 Ford Fiesta 1.4 TDCi için çevrimdışı, Türkçe, sade arayüzlü ve ayarlanabilir şeffaflıklı Bluetooth ELM327 OBD2 araç takip uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,207 @@
+FIESTA OBD - PROJE YEDEK VE GELISTIRME REHBERI (SURUM 1.0.0)
+================================================================
+
+Hedef Arac       : 2011 Ford Fiesta 1.4 TDCi (Euro 4)
+Hedef Telefon    : Xiaomi Redmi Note 10S (Android API 24-37)
+Paket Kimligi    : com.aistudio.fiestaobd.tdckmx
+Ad Alani         : com.example
+Gizlilik         : %100 cevrimdisi, Turkce, reklamsiz, hesapsiz, bulutsuz.
+
+----------------------------------------------------------------
+1. TUM ASAMALAR OZETI (ASAMA 1 - 10)
+----------------------------------------------------------------
+
+Asama 1:
+Uygulama iskeleti, koyu yari saydam tema, seffaflik ayarlari,
+izin istemeyen fotograf secici, alt gezinme cubugu.
+
+Asama 2:
+Surus ekraninin referans gorsele gore Ford Fiesta Mk7 kokpit
+tasarimina donusturulmesi (canli devir/hiz gostergeleri, yan veri
+kutucuklari, mavi Ford Fiesta on gorunum).
+
+Asama 3:
+Klasik Bluetooth (SPP) ELM327 baglantisi, yeniden baglanma,
+yalitilmis Deneme Modu (SimulatorObdTransport) ve temel canli veri
+ayristirma.
+
+Asama 4:
+Desteklenen olcum kodu taramasi (0100/0120/0140/0160), desteklenmeyen
+degerlerde "Desteklenmiyor" gosterimi ve oncelikli sorgulama dongusu.
+
+Asama 5:
+Yakit sekmesinden Yolculuk Sayaci olusturma (mesafe, ortalama tuketim,
+ortalama/en yuksek hiz, sure), uzun sureli yerel arsiv ve
+CSV / ZIP / JSON disa aktarim.
+
+Asama 6:
+Ariza kodlari tarama (Mod 03/07/0A), Ariza Ani Kaydi (Mod 02),
+cift onayli guvenlik kilitli silme (Mod 04), ekran kapaliyken kayit
+icin on plan servisi.
+
+Asama 7:
+Duzenlenebilir 6 kutucuklu surus panosu (dikey/yatay ayri duzen),
+gorsel ve sesli uyari esikleri (hararet, aku gerilimi, devir).
+
+Asama 8:
+Dizel tuketim hesabi, depo dolum kayitlari, duzeltme katsayisi,
+ham veri kaydi (Room v4), donem analiz grafikleri, JSON yedekten
+geri yukleme, eski veri temizleme, sasi numarasi gizli hata gunlugu
+disa aktarimi.
+
+Asama 9:
+Salt okunur Deneysel Mod 22 ve Ozel Olcum Kodu olusturucu
+(01, 09, 22 serbest; yazma/silme komutlari engelli).
+
+Turkce Terim Duzeltmesi:
+Tum kullanici arayuzunde otomotiv literaturune uygun Turkce
+karsiliklar kullanildi: dev/dk, km/sa, Ortak yakit hatti basinci,
+Hava akismetre, Emme manifoldu mutlak basinci, Turbo doldurma basinci,
+Aku gerilimi, Ariza ani kaydi, Motor ariza lambasi, Sasi numarasi,
+Yolculuk sayaci, Deneme modu, Duzeltme katsayisi, Olcum kodu,
+Basarili / Kod 31.
+
+Asama 10:
+Son izin/gizlilik kontrolleri, 1.0.0 yayin surumu, birim testleri ve
+imzali APK / kurulum rehberi.
+
+----------------------------------------------------------------
+2. GORSELLER VE KAYNAK DOSYALAR
+----------------------------------------------------------------
+
+- Surus ekrani referans tasarim gorseli:
+  public/assets/aistudio/image_561e638f.png
+
+- Mavi Ford Fiesta on gorunum gorseli:
+  app/src/main/res/drawable/fiesta_car_clean.png
+
+- Uygulama simgesi ana cizimi:
+  app/src/main/res/drawable/ic_fiesta_obd_art.png
+
+- Uyarlanabilir uygulama simgesi (XML ve mipmap):
+  app/src/main/res/drawable/ic_launcher_foreground.xml
+  app/src/main/res/drawable/ic_launcher_background.xml
+  app/src/main/res/mipmap-anydpi-v26/
+  app/src/main/res/mipmap-mdpi/ ... mipmap-xxxhdpi/
+
+- Metin kaynaklari:
+  app/src/main/res/values/strings.xml
+
+- Ozel yazi tipleri:
+  app/src/main/res/font/
+
+----------------------------------------------------------------
+3. KOD KLASOR YAPISI
+----------------------------------------------------------------
+
+Giris Noktasi:
+- app/src/main/java/com/example/MainActivity.kt
+
+Bluetooth SPP / Deneme Modu / OBD2 / Ariza Kodlari:
+- app/src/main/java/com/example/obd/BluetoothSppTransport.kt
+- app/src/main/java/com/example/obd/SimulatorObdTransport.kt
+- app/src/main/java/com/example/obd/ObdTransport.kt
+- app/src/main/java/com/example/obd/ObdConnectionManager.kt
+- app/src/main/java/com/example/obd/ObdModels.kt
+- app/src/main/java/com/example/obd/ObdParser.kt
+- app/src/main/java/com/example/obd/ObdPidCatalog.kt
+- app/src/main/java/com/example/obd/DtcCatalog.kt
+- app/src/main/java/com/example/obd/CustomPidModels.kt
+
+Veritabani, Yolculuk Sayaci, Yakit, Arsiv ve Disa/Ice Aktarim:
+- app/src/main/java/com/example/data/FiestaDatabase.kt
+- app/src/main/java/com/example/data/TripDao.kt
+- app/src/main/java/com/example/data/TripEntities.kt
+- app/src/main/java/com/example/data/TripRepository.kt
+- app/src/main/java/com/example/data/DtcEntities.kt
+- app/src/main/java/com/example/data/DtcRepository.kt
+- app/src/main/java/com/example/data/FuelEntities.kt
+- app/src/main/java/com/example/data/RawObdLogEntities.kt
+- app/src/main/java/com/example/data/DataExporter.kt
+- app/src/main/java/com/example/data/DataImporter.kt
+
+Arka Plan Servisi:
+- app/src/main/java/com/example/service/ObdRecordingService.kt
+
+Ayarlar ve DataStore:
+- app/src/main/java/com/example/settings/AppearanceModels.kt
+- app/src/main/java/com/example/settings/AppearanceRepository.kt
+- app/src/main/java/com/example/settings/ConnectionPreferences.kt
+- app/src/main/java/com/example/settings/CustomPidPreferences.kt
+- app/src/main/java/com/example/settings/DashboardModels.kt
+- app/src/main/java/com/example/settings/DashboardRepository.kt
+- app/src/main/java/com/example/settings/FuelPreferences.kt
+- app/src/main/java/com/example/settings/PermissionHelper.kt
+
+Ekranlar ve Bilesenler:
+- app/src/main/java/com/example/ui/MainViewModel.kt
+- app/src/main/java/com/example/ui/screens/DriveScreen.kt
+- app/src/main/java/com/example/ui/screens/LiveDataScreen.kt
+- app/src/main/java/com/example/ui/screens/DtcScreen.kt
+- app/src/main/java/com/example/ui/screens/HistoryScreen.kt
+- app/src/main/java/com/example/ui/screens/SettingsScreen.kt
+- app/src/main/java/com/example/ui/screens/ConnectionCard.kt
+- app/src/main/java/com/example/ui/screens/AlertSettingsCard.kt
+- app/src/main/java/com/example/ui/screens/FuelSectionCards.kt
+- app/src/main/java/com/example/ui/screens/TripMeterCards.kt
+- app/src/main/java/com/example/ui/screens/AnalyticsCards.kt
+- app/src/main/java/com/example/ui/screens/ExperimentalPidSection.kt
+- app/src/main/java/com/example/ui/components/CockpitGauges.kt
+- app/src/main/java/com/example/ui/components/CommonComponents.kt
+- app/src/main/java/com/example/ui/components/DashboardEditorDialogs.kt
+- app/src/main/java/com/example/ui/components/EditableMetricPod.kt
+
+Birim Testleri:
+- app/src/test/java/com/example/ObdParserTest.kt
+- app/src/test/java/com/example/TripAndExportTest.kt
+- app/src/test/java/com/example/DtcParserTest.kt
+- app/src/test/java/com/example/DashboardConfigTest.kt
+- app/src/test/java/com/example/FuelMathTest.kt
+- app/src/test/java/com/example/Stage8ArchiveTest.kt
+- app/src/test/java/com/example/Stage9CustomPidTest.kt
+
+----------------------------------------------------------------
+4. IZINLER VE GUVENLIK KURALLARI
+----------------------------------------------------------------
+
+Istenmeyen izinler:
+- Internet, genis depolama (READ_EXTERNAL_STORAGE, READ_MEDIA_IMAGES),
+  konum (ACCESS_FINE_LOCATION) ve reklam izni YOKTUR.
+
+Kullanilan izinler:
+- Android 11 ve alti : BLUETOOTH, BLUETOOTH_ADMIN
+- Android 12 ve uzeri: BLUETOOTH_CONNECT, BLUETOOTH_SCAN (neverForLocation)
+- Kayit ve uyarilar  : POST_NOTIFICATIONS, FOREGROUND_SERVICE,
+                       FOREGROUND_SERVICE_CONNECTED_DEVICE
+
+Ariza silme kilidi (Mod 04):
+- Yalnizca arac dururken (0 km/sa) ve motor kapaliyken (0 dev/dk),
+  iki asamali onayla calisir.
+
+Ozel olcum kodu guvenligi:
+- Yalnizca salt okunur Mod 01, 09, 22 komutlarina izin verilir.
+- Yazma, silme ve sifirlama komutlari engellenir.
+
+----------------------------------------------------------------
+5. ILERIDE DUZENLEME VE APK ALMA
+----------------------------------------------------------------
+
+1. GitHub veya ZIP ile yedekleme:
+   - GitHub'a gonderdiginde tum kodlar, testler, simgeler ve
+     public/assets/aistudio/ gorselleri birlikte saklanir.
+   - AI Studio menusunden ZIP olarak indir secenegi ile tum projeyi
+     bilgisayarina alabilirsin.
+
+2. Android Studio'da duzenleme:
+   - Klasoru Android Studio ile ac (build.gradle.kts,
+     settings.gradle.kts ve gradle/ dahil).
+   - Testleri calistirmak icin:
+     ./gradlew :app:testDebugUnitTest
+   - Imzali APK almak icin:
+     Build > Generate Signed App Bundle / APK
+     (Kendi .jks anahtarini ve sifresini guvenli sakla.)
+
+3. Xiaomi Redmi Note 10S ayarlari:
+   - Telefon Bluetooth ayarlarindan ELM327 adaptorunu eslestir.
+   - Ayarlar > Uygulamalar > Fiesta OBD > Pil tasarrufu >
+     Kisitlama yok secenegini ac.
